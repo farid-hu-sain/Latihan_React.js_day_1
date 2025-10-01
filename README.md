@@ -116,3 +116,7 @@ Jadi kesimpulannya:
  - Navigasi agak lambat karena tiap klik harus reload page baru
  - banyak kode yang berulang
  - tidak seinteraktif SPA
+
+
+<img width="1920" height="1200" alt="Screenshot (323)" src="https://github.com/user-attachments/assets/a2c2ba37-98ed-4ab2-a1fa-e059cbcc75c8" />
+
